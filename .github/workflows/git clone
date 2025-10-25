@@ -1,0 +1,3 @@
+# 作業PCで
+git clone --mirror https://github.com/<あなたのユーザ名>/<リポジトリ名>.git backup-repo.git
+# mirror は完全バックアップ（push/pull 含む）
